@@ -16,7 +16,7 @@ class Config(object):
     ADMIN_URL = "https://t.me/ind_gamer_1"
     BOT_UPTIME  = time.time()
     START_PIC   = os.environ.get("START_PIC", "https://i.ibb.co/bMFcCB6B/59kLh.jpg")
-    ADMIN       = [int(admin) if id_pattern.search(admin) else admin for admin in os.environ.get('ADMIN', '').split()]
+    ADMIN       = [int(admin) if id_pattern.search(admin) else admin for admin in os.environ.get('ADMIN', '5665480584').split()]
     FORCE_SUB   = os.environ.get("FORCE_SUB", "https://i.ibb.co/bMFcCB6B/59kLh.jpg") 
     LOG_CHANNEL = int(os.environ.get("LOG_CHANNEL", "-1002599753693"))
     FSUB_PIC = os.environ.get("FSUB_PIC", "")
